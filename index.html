@@ -2441,8 +2441,8 @@
         secondsEl.textContent = pad(totalSeconds % 60);
       }
 
+            const timer = setInterval(tick, 1000);
       tick();
-      const timer = setInterval(tick, 1000);
     })();
 
     /* ── Password gate ──────────────────────────────────────────── */
